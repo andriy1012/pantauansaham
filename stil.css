@@ -1,0 +1,46 @@
+
+    body {
+      font-family: Arial, sans-serif;
+      padding: 10px;
+      background: #000000;
+    }
+    h1 {
+      text-align: center;
+      color: #ccc;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: rgb(0, 0, 0);
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 8px;
+      text-align: left;
+      color: #ffffff;
+    }
+    .col-Open { color: orange; font-weight: bold; }
+    .col-Low { color: red; font-weight: bold; }
+    .col-High { color: green; font-weight: bold; }
+
+    /* Responsive: jadi card di HP */
+    @media (max-width: 768px) {
+      table thead { display: none; }
+      table, tbody, tr, td { display: block; width: 97%; }
+      tr { margin-bottom: 15px; border: 1px solid #000000; border-radius: 8px; padding : 1px; background: #ffffff; }
+      td {
+        background-color: #000000;
+        color: #ffffff;
+        text-align: right;
+        border: none;
+        border-bottom: 1px dotted #fffdfd;
+        font-size: 14px;
+      }
+      td::before {
+        content: attr(data-label);
+        float: left;
+        font-weight: bold;
+      }
+    }
+  
